@@ -1,0 +1,9 @@
+﻿.idea/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+model_output/
+ner/model_output/
